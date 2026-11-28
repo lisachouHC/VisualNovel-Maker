@@ -5,17 +5,14 @@
   "bgs": {
    "alley_rain": "alley_rain",
    "City_bg_4": "City_bg_4",
-   "clubroom": "Club Room",
+   "clubroom": "社團教室",
    "HALLWAY": "飯店走廊",
    "matuli": "祭典",
    "Murder_at_the_KOGETSUKAN": "海邊外面城堡",
    "My_Room_Servant_Summer_Festival_2018": "My_Room_Servant_Summer_Festival_2018",
    "My_Room_White_Day_2019": "吧檯",
    "OrderCall": "OrderCall",
-   "pharmacy_dark": "pharmacy_dark",
    "Sea": "Sea",
-   "shelter_dawn_empty": "shelter_dawn_empty",
-   "shelter_rain": "shelter_rain",
    "shelter_sunset": "shelter_sunset",
    "Street": "Street",
    "Street2": "Street2"
@@ -98,11 +95,18 @@
    "shutter_close": "shutter_close",
    "zombie_roar": "zombie_roar"
   },
-  "mainBgm": "bgm_1-06. Familiar Melody"
+  "mainBgm": "bgm_1-06. Familiar Melody",
+  "endings": {
+   "BAD": "To be continue.",
+   "HAPPY": "HAPPY",
+   "MERRYBAD_A": "MERRYBAD_A",
+   "MERRYBAD_B": "MERRYBAD_B",
+   "NE1": "海邊結局"
+  }
  },
- "savedAt": "2026-11-28T12:47:20.087Z",
+ "savedAt": "2026-11-28T13:32:45.807Z",
  "dialog": {
-  "csvHash": "6f6e6d24",
+  "csvHash": "96f8ccb6",
   "title": "送禮物大作戰",
   "startId": "7yjsbykp",
   "edges": [
@@ -2547,7 +2551,7 @@
     "flagName": "",
     "flagSource": null,
     "endKey": "",
-    "bg": "bg_pharmacy_dark",
+    "bg": "",
     "bgm": "bgm_3-20. Summer Adventure",
     "sfx": "",
     "sfxLoop": false,
