@@ -213,8 +213,8 @@ S1-1100,,대사,理查一世,충격,"沒事的！
 S1-1110,,대사,約翰,기본,"真令人不安。
 不過任何野生動物應該都贏不了兄長大人吧。",,,,,,,,,,Characters/John,default,,,✓
 S1-1120,,대사,내레이터,기본,"兩人來到公園，現在正值中午時段，有不少人正在公園上進行野餐。
-其中也包括和約翰一樣是有很多狗狗的日本從者。",,,,,,bgm_3-20. Summer Adventure,,,,Characters/Narrator,default,Sounds/BGM/3-20. Summer Adventure.mp3,,✓
-S1-1130,,대사,曲亭馬琴,웃음,"這不是約翰嗎？
+其中也包括和約翰一樣是有很多狗狗的日本從者。",,,,,bg_Park_Summer,bgm_3-20. Summer Adventure,,,,Characters/Narrator,default,Sounds/BGM/3-20. Summer Adventure.mp3,,✓
+S1-1130,,대사,曲亭馬琴,웃음,"這不是約翰公嗎？
 您也是來度過這個聖誕節的嗎？",,,,,,,,,,Characters/Bakin,smile,,,✓
 S1-1140,,대사,約翰,웃음,"您好，馬琴先生。
 是的，現在和家兄算在度假中吧。
@@ -271,11 +271,14 @@ S1-1370,,대사,理查一世,주눅,"如果這是之後要成為補充御主領�
 就不能隨便開寶具了。",,,,,,,,,,Characters/Character1,timid,,,✓
 S1-1380,,대사,理查一世,충격,"那換個方式，赤手來對決吧。
 袋鼠們叫出你們的老大來，由我動手來讓你知道人類的厲害。",,,,,,bgm_3-10. Dive to the Fes -SUMMER BATTLE 4-,,,,Characters/Character1,shock,Sounds/BGM/3-10. Dive to the Fes -SUMMER BATTLE 4-.mp3,,✓
-S1-1390,,대사,내레이터,기본,一人一袋鼠從公園打,,,,,bg_Sea,,,,,Characters/Narrator,default,,,✓
+S1-1390,,대사,내레이터,기본,"一人一袋鼠從公園的頭打到公園的尾。
+激烈的戰鬥讓喜愛戰鬥的從者都跑出來湊熱鬧為兩人加油。
+袋鼠老大被汪吉那注入強大魔力和理查一世打的不分上下，最後打到累兩兩倒在一旁的草地上。",,,,,bg_park_with_water,,,,,Characters/Narrator,default,,,✓
 S1-1400,,대사,理查一世,기본,"真是厲害呢。
-我從來沒有和兩腳站立的野獸互毆過。
-我承認你是個強者。",,,,,,,,,,Characters/Character1,default,,,✓
-S1-1410,,대사,내레이터,웃음,御主真是厲害,,,,,,,,,,Characters/Narrator,smile,,,✓
+我從來沒有和兩腳站立的野獸互毆過後被打到倒地。
+我承認你是個強者。",,,,,,bgm_2-11. A Lively Voyage,,,,Characters/Character1,default,Sounds/BGM/2-11. A Lively Voyage.mp3,,✓
+S1-1410,,대사,내레이터,웃음,"袋鼠老大也發出了臣服的聲音。
+跨物種的交流或許就是一瞬間的事情吧。",,,,,,,,,,Characters/Narrator,smile,,,✓
 S1-1420,,대사,約翰,충격,"第一次看到肉搏後躺到在地的兄長大人。
 澳洲的動物真是令人畏懼。",,,,,,,,,,Characters/John,shock,,,✓
 S1-1430,,대사,達文西,주눅,"袋鼠可是有兩倍澳洲人民的數量喔。

@@ -2,7 +2,7 @@
  "about": "에디터 UI 탭에서 만든 화면 배치와 글자 설정이에요. 게임(index.html)이 읽어요. 좌표는 1280×720 화면 기준이에요.",
  "version": 1,
  "gameTitle": "送禮物大作戰",
- "titleBgm": "",
+ "titleBgm": "Sounds/BGM/1-16. Lively Journey.mp3",
  "dialogBox": {
   "x": 48,
   "y": 488,
@@ -69,8 +69,8 @@
    "color": ""
   },
   "title": {
-   "size": 104,
-   "color": ""
+   "size": 116,
+   "color": "#fbdfdf"
   },
   "menu": {
    "size": 28,
