@@ -28,7 +28,7 @@ S1-170,,대사,理查一世,기본,"夏日的聖誕節，真是嶄新的體驗�
 不知道約翰來了沒有。",,,,,bg_My_Room_Servant_Summer_Festival_2018,bgm_1-16. Lively Journey,,,,Characters/Character1,default,Sounds/BGM/1-16. Lively Journey.mp3,,✓
 S1-180,,대사,理查一世,슬픔,......,,,,,,,,,,Characters/Character1,sad,,,✓
 S1-190,,대사,理查一世,충격,"好！
-去找約翰吧！",,,,,,,,,,Characters/Character1,shock,,,✓
+去找約翰吧！",,,,,,,sfx_door_lock,,,Characters/Character1,shock,,Sounds/SFX/door_lock.wav,✓
 S1-200,,대사,내레이터,기본,在剛出房門的時候，撞上了另一個人。,,,,,bg_HALLWAY,,,,,Characters/Narrator,default,,,✓
 S1-210,,대사,難敵,화남,"是誰啊！
 ......
@@ -378,7 +378,7 @@ S1-1950,,대사,理查一世,화남,"賜予甚麼的，不要說這麼冷淡的�
 我們兄弟一起好好培養這塊領地吧。",,,,,,,,,,Characters/Character1,angry,,,✓
 S1-1960,,대사,無地王,슬픔,我將盡我所能。,,,,,,,,,,Characters/LackLand,sad,,,✓
 S1-1970,,대사,내레이터,기본,"理查想著兄弟二人能在領地上暢談理想、政治、夢想。
-然而在理查一世將領地送給無地王後，兩人在特異點結束前都再也沒見過一次面。",,,,,bg_Murder_at_the_KOGETSUKAN,,,,,Characters/Narrator,default,,,✓
+然而在理查一世將領地送給無地王後，兩人在特異點結束前都再也沒見過一次面。",,,,,bg_Murder_at_the_KOGETSUKAN,bgm_ending_merrybad,,,,Characters/Narrator,default,Sounds/BGM/ending_merrybad.mp3,,✓
 S1-1980,,대사,내레이터,기본,夏日聖誕節就這樣過去了,,,,,,,,,,Characters/Narrator,default,,,✓
 S1-1990,,엔딩,,,將軍在外征戰。忘記同領主相見之夢。,,,,ENDING_BE1,,,,,,,,,,✓
 S1-2000,,대사,내레이터,기본,"或許是享受這份寂靜。
@@ -455,7 +455,7 @@ S1-2400,,대사,理查一世,슬픔,"別這麼說啦，約翰。
 S1-2410,,대사,約翰,슬픔,"可是那樣......嗚。
 又被兄長大人抓住先機的感覺......",,,,,,,,,,Characters/John,sad,,,✓
 S1-2420,,대사,내레이터,기본,"煙火秀準備要結束，發射的煙火數量越來越少。
-世界又要趨近於黑暗時，理查感受到約翰的靠近。",,,,,,,,,,Characters/Narrator,default,,,✓
+世界又要趨近於黑暗時，理查感受到約翰的靠近。",,,,,bg_summerHanabi_waves,bgm_ending_happy,,,,Characters/Narrator,default,Sounds/BGM/ending_happy.mp3,,✓
 S1-2430,,대사,내레이터,기본,"理查的手被約翰因夜晚海風而冰冷的手附上。
 衣物的摩擦聲，重量的靠近，無不暗示兩人的距離越來越近。",,,,,,,,,,Characters/Narrator,default,,,✓
 S1-2440,,대사,約翰,웃음,"那個......我想說......
@@ -464,8 +464,8 @@ S1-2440,,대사,約翰,웃음,"那個......我想說......
 S1-2450,,대사,내레이터,기본,"最後一發煙火熄滅，世界陷入黑暗。
 理查只感受到約翰將另一隻手摸上她的臉頰，溫熱的鼻息靠近。
 越來越近......",,,,,,,,,,Characters/Narrator,default,,,✓
-S1-2460,,대사,내레이터,기본,直到柔軟的觸感落下。,,,,,,,sfx_freesound_community-short-kiss-96901,,,Characters/Narrator,default,,Sounds/SFX/freesound_community-short-kiss-96901.mp3,✓
-S1-2470,,대사,내레이터,기본,當理查的眼睛適應黑暗後只見滿臉通紅的約翰帶著兩隻狗跑走。,,,,,,,,,,Characters/Narrator,default,,,✓
+S1-2460,,대사,내레이터,기본,直到柔軟的觸感落下。,,,,,bg_blavk,,sfx_freesound_community-short-kiss-96901,,,Characters/Narrator,default,,Sounds/SFX/freesound_community-short-kiss-96901.mp3,✓
+S1-2470,,대사,내레이터,기본,當理查的眼睛適應黑暗後只見滿臉通紅的約翰帶著兩隻狗跑走。,,,,,bg_summerHanabi_waves,,,,,Characters/Narrator,default,,,✓
 S1-2480,,대사,理查一世,충격,"約、約翰剛我甚麼都看不見啊！
 再一次！再一次啊！",,,,,,bgm_1-16. Lively Journey,,,,Characters/Character1,shock,Sounds/BGM/1-16. Lively Journey.mp3,,✓
 S1-2490,,대사,約翰,화남,"才~不~要~
@@ -475,7 +475,7 @@ S1-2500,,대사,理查一世,충격,"甚麼！
 別說這麼無情的話嘛！",,,,,,,,,,Characters/Character1,shock,,,✓
 S1-2510,,대사,내레이터,기본,"當然約翰很快就被理查追上，但不論理查軟硬兼磨。
 約翰都不再主動再做一次當時在海邊做的事情。",,,,,,,,,,Characters/Narrator,default,,,✓
-S1-2520,,엔딩,,,聖誕節快樂，金雀花兄弟,,,,ENDING_HAPPY,,,,,,,,,,✓
+S1-2520,,엔딩,,,MerryChrismas,,,,ENDING_HAPPY,,,,,,,,,,✓
 S1-2530,,대사,理查一世,주눅,"我看你好像一直有在注意，才想幫妳拿下。
 畢竟花了約翰的錢嘛。
 而且多少......想作為哥哥做些讓你高興的事。",S1-2270,,,,,,,,,Characters/Character1,timid,,,✓
